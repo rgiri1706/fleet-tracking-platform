@@ -386,7 +386,7 @@ For questions or issues:
 
 ## 📹 Demo
 
-A video demonstration showing the key workflows is available: [Link to video] (Record a 2-3 minute walkthrough showing admin and driver flows)
+A video demonstration showing the key workflows is available: [https://www.loom.com/share/65fbd34a61804c208a9ff24c4f6d50eb] (Record a 2-3 minute walkthrough showing admin and driver flows)
 
 ## 🎯 Submission Checklist
 
