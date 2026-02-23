@@ -1,0 +1,409 @@
+{
+  "hubs": [
+    {
+      "id": "hub-1",
+      "name": "Downtown Distribution Hub",
+      "type": "hub",
+      "address": "123 Main St, New York, NY",
+      "coordinates": { "lat": 40.7128, "lng": -74.0060 },
+      "inventory": {
+        "diesel": 15000,
+        "petrol": 12000,
+        "lpg": 8000
+      }
+    },
+    {
+      "id": "hub-2",
+      "name": "North Side Distribution Hub",
+      "type": "hub",
+      "address": "456 Park Ave, New York, NY",
+      "coordinates": { "lat": 40.7589, "lng": -73.9851 },
+      "inventory": {
+        "diesel": 18000,
+        "petrol": 14000,
+        "lpg": 10000
+      }
+    },
+    {
+      "id": "terminal-1",
+      "name": "East Terminal",
+      "type": "terminal",
+      "address": "789 Broadway, New York, NY",
+      "coordinates": { "lat": 40.7484, "lng": -73.9857 },
+      "inventory": {
+        "diesel": 5000,
+        "petrol": 4500,
+        "lpg": 3000
+      }
+    },
+    {
+      "id": "terminal-2",
+      "name": "West Terminal",
+      "type": "terminal",
+      "address": "321 Fifth Ave, New York, NY",
+      "coordinates": { "lat": 40.7516, "lng": -73.9755 },
+      "inventory": {
+        "diesel": 6000,
+        "petrol": 5500,
+        "lpg": 3500
+      }
+    },
+    {
+      "id": "terminal-3",
+      "name": "South Terminal",
+      "type": "terminal",
+      "address": "654 Madison Ave, New York, NY",
+      "coordinates": { "lat": 40.7614, "lng": -73.9776 },
+      "inventory": {
+        "diesel": 4500,
+        "petrol": 4000,
+        "lpg": 2500
+      }
+    },
+    {
+      "id": "terminal-4",
+      "name": "Central Terminal",
+      "type": "terminal",
+      "address": "987 Lexington Ave, New York, NY",
+      "coordinates": { "lat": 40.7549, "lng": -73.9840 },
+      "inventory": {
+        "diesel": 7000,
+        "petrol": 6500,
+        "lpg": 4000
+      }
+    },
+    {
+      "id": "terminal-5",
+      "name": "Harbor Terminal",
+      "type": "terminal",
+      "address": "147 Water St, New York, NY",
+      "coordinates": { "lat": 40.7033, "lng": -74.0120 },
+      "inventory": {
+        "diesel": 5500,
+        "petrol": 5000,
+        "lpg": 3200
+      }
+    }
+  ],
+  "drivers": [
+    {
+      "id": "driver-1",
+      "name": "John Smith",
+      "license": "DL-123456",
+      "phone": "+1-555-0100",
+      "email": "john.smith@fleet.com",
+      "status": "active"
+    },
+    {
+      "id": "driver-2",
+      "name": "Sarah Johnson",
+      "license": "DL-234567",
+      "phone": "+1-555-0101",
+      "email": "sarah.johnson@fleet.com",
+      "status": "active"
+    },
+    {
+      "id": "driver-3",
+      "name": "Michael Brown",
+      "license": "DL-345678",
+      "phone": "+1-555-0102",
+      "email": "michael.brown@fleet.com",
+      "status": "active"
+    },
+    {
+      "id": "driver-4",
+      "name": "Emily Davis",
+      "license": "DL-456789",
+      "phone": "+1-555-0103",
+      "email": "emily.davis@fleet.com",
+      "status": "active"
+    },
+    {
+      "id": "driver-5",
+      "name": "David Wilson",
+      "license": "DL-567890",
+      "phone": "+1-555-0104",
+      "email": "david.wilson@fleet.com",
+      "status": "active"
+    },
+    {
+      "id": "driver-6",
+      "name": "Jessica Martinez",
+      "license": "DL-678901",
+      "phone": "+1-555-0105",
+      "email": "jessica.martinez@fleet.com",
+      "status": "active"
+    },
+    {
+      "id": "driver-7",
+      "name": "Robert Taylor",
+      "license": "DL-789012",
+      "phone": "+1-555-0106",
+      "email": "robert.taylor@fleet.com",
+      "status": "active"
+    },
+    {
+      "id": "driver-8",
+      "name": "Amanda Anderson",
+      "license": "DL-890123",
+      "phone": "+1-555-0107",
+      "email": "amanda.anderson@fleet.com",
+      "status": "active"
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-1",
+      "registration": "TRK-101",
+      "capacity": 8000,
+      "type": "Tanker",
+      "status": "available"
+    },
+    {
+      "id": "vehicle-2",
+      "registration": "TRK-102",
+      "capacity": 10000,
+      "type": "Tanker",
+      "status": "available"
+    },
+    {
+      "id": "vehicle-3",
+      "registration": "TRK-103",
+      "capacity": 7500,
+      "type": "Tanker",
+      "status": "available"
+    },
+    {
+      "id": "vehicle-4",
+      "registration": "TRK-104",
+      "capacity": 9000,
+      "type": "Tanker",
+      "status": "available"
+    },
+    {
+      "id": "vehicle-5",
+      "registration": "TRK-105",
+      "capacity": 8500,
+      "type": "Tanker",
+      "status": "available"
+    },
+    {
+      "id": "vehicle-6",
+      "registration": "TRK-106",
+      "capacity": 7000,
+      "type": "Tanker",
+      "status": "available"
+    },
+    {
+      "id": "vehicle-7",
+      "registration": "TRK-107",
+      "capacity": 9500,
+      "type": "Tanker",
+      "status": "available"
+    },
+    {
+      "id": "vehicle-8",
+      "registration": "VAN-201",
+      "capacity": 5000,
+      "type": "Van",
+      "status": "available"
+    },
+    {
+      "id": "vehicle-9",
+      "registration": "VAN-202",
+      "capacity": 5500,
+      "type": "Van",
+      "status": "available"
+    },
+    {
+      "id": "vehicle-10",
+      "registration": "TRK-108",
+      "capacity": 8000,
+      "type": "Tanker",
+      "status": "available"
+    }
+  ],
+  "orders": [
+    {
+      "id": "order-1",
+      "destinationId": "terminal-5",
+      "product": "diesel",
+      "quantity": 5000,
+      "deliveryDate": "2026-02-22",
+      "assignedDriverId": "driver-1",
+      "assignedVehicleId": "vehicle-1",
+      "status": "assigned",
+      "createdAt": "2026-02-20T10:00:00Z"
+    },
+    {
+      "id": "order-2",
+      "destinationId": "terminal-1",
+      "product": "petrol",
+      "quantity": 4500,
+      "deliveryDate": "2026-02-22",
+      "assignedDriverId": "driver-2",
+      "assignedVehicleId": "vehicle-2",
+      "status": "in_progress",
+      "createdAt": "2026-02-20T11:00:00Z"
+    },
+    {
+      "id": "order-3",
+      "destinationId": "terminal-2",
+      "product": "diesel",
+      "quantity": 6000,
+      "deliveryDate": "2026-02-23",
+      "assignedDriverId": "driver-3",
+      "assignedVehicleId": "vehicle-3",
+      "status": "assigned",
+      "createdAt": "2026-02-21T09:00:00Z"
+    },
+    {
+      "id": "order-4",
+      "destinationId": "terminal-3",
+      "product": "lpg",
+      "quantity": 3000,
+      "deliveryDate": "2026-02-23",
+      "assignedDriverId": "driver-4",
+      "assignedVehicleId": "vehicle-4",
+      "status": "pending",
+      "createdAt": "2026-02-21T10:00:00Z"
+    },
+    {
+      "id": "order-5",
+      "destinationId": "terminal-4",
+      "product": "petrol",
+      "quantity": 5500,
+      "deliveryDate": "2026-02-24",
+      "assignedDriverId": null,
+      "assignedVehicleId": null,
+      "status": "pending",
+      "createdAt": "2026-02-21T14:00:00Z"
+    },
+    {
+      "id": "order-6",
+      "destinationId": "terminal-5",
+      "product": "diesel",
+      "quantity": 4000,
+      "deliveryDate": "2026-02-21",
+      "assignedDriverId": "driver-5",
+      "assignedVehicleId": "vehicle-5",
+      "status": "completed",
+      "createdAt": "2026-02-19T08:00:00Z",
+      "completedAt": "2026-02-21T15:30:00Z"
+    },
+    {
+      "id": "order-7",
+      "destinationId": "terminal-1",
+      "product": "lpg",
+      "quantity": 2500,
+      "deliveryDate": "2026-02-21",
+      "assignedDriverId": "driver-6",
+      "assignedVehicleId": "vehicle-6",
+      "status": "completed",
+      "createdAt": "2026-02-19T09:00:00Z",
+      "completedAt": "2026-02-21T16:00:00Z"
+    },
+    {
+      "id": "order-8",
+      "destinationId": "terminal-2",
+      "product": "petrol",
+      "quantity": 5000,
+      "deliveryDate": "2026-02-25",
+      "assignedDriverId": null,
+      "assignedVehicleId": null,
+      "status": "pending",
+      "createdAt": "2026-02-22T08:00:00Z"
+    }
+  ],
+  "allocations": [
+    {
+      "id": "alloc-1",
+      "driverId": "driver-1",
+      "vehicleId": "vehicle-1",
+      "date": "2026-02-22",
+      "shiftStarted": true,
+      "shiftEnded": false,
+      "startTime": "2026-02-22T08:00:00Z",
+      "endTime": null
+    },
+    {
+      "id": "alloc-2",
+      "driverId": "driver-2",
+      "vehicleId": "vehicle-2",
+      "date": "2026-02-22",
+      "shiftStarted": true,
+      "shiftEnded": false,
+      "startTime": "2026-02-22T08:30:00Z",
+      "endTime": null
+    },
+    {
+      "id": "alloc-3",
+      "driverId": "driver-3",
+      "vehicleId": "vehicle-3",
+      "date": "2026-02-23",
+      "shiftStarted": false,
+      "shiftEnded": false,
+      "startTime": null,
+      "endTime": null
+    },
+    {
+      "id": "alloc-4",
+      "driverId": "driver-4",
+      "vehicleId": "vehicle-4",
+      "date": "2026-02-23",
+      "shiftStarted": false,
+      "shiftEnded": false,
+      "startTime": null,
+      "endTime": null
+    },
+    {
+      "id": "alloc-5",
+      "driverId": "driver-5",
+      "vehicleId": "vehicle-5",
+      "date": "2026-02-21",
+      "shiftStarted": true,
+      "shiftEnded": true,
+      "startTime": "2026-02-21T08:00:00Z",
+      "endTime": "2026-02-21T17:00:00Z"
+    }
+  ],
+  "gpsUpdates": [
+    {
+      "id": "gps-1",
+      "driverId": "driver-1",
+      "vehicleId": "vehicle-1",
+      "coordinates": { "lat": 40.7200, "lng": -74.0050 },
+      "timestamp": "2026-02-22T10:30:00Z"
+    },
+    {
+      "id": "gps-2",
+      "driverId": "driver-2",
+      "vehicleId": "vehicle-2",
+      "coordinates": { "lat": 40.7450, "lng": -73.9900 },
+      "timestamp": "2026-02-22T10:35:00Z"
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-1",
+      "name": "Diesel",
+      "code": "diesel",
+      "unit": "liters",
+      "minStockLevel": 5000
+    },
+    {
+      "id": "prod-2",
+      "name": "Petrol",
+      "code": "petrol",
+      "unit": "liters",
+      "minStockLevel": 4000
+    },
+    {
+      "id": "prod-3",
+      "name": "LPG",
+      "code": "lpg",
+      "unit": "liters",
+      "minStockLevel": 3000
+    }
+  ]
+}
